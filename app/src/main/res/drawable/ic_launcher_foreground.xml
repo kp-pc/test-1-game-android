@@ -1,0 +1,42 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Star sparkle Top Left -->
+    <path
+        android:fillColor="#A855F7"
+        android:pathData="M24,32 L26.5,35 L30,35.5 L27,38 L28,41.5 L24,39.5 L20,41.5 L21,38 L18,35.5 L21.5,35 Z" />
+    <!-- Star sparkle Top Right -->
+    <path
+        android:fillColor="#F43F5E"
+        android:pathData="M84,28 L86,30 L89,30.5 L87,32.5 L87.5,35.5 L84,34 L80.5,35.5 L81,32.5 L79,30.5 L82,30 Z" />
+    <!-- Central Glowing Shield or Portal Outline -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#8B5CF6"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M54,20 C35,20 30,35 30,55 C30,75 42,88 54,92 C66,88 78,75 78,55 C78,35 73,20 54,20 Z" />
+    <!-- Stylized Dark Sword in the Center -->
+    <!-- Blade -->
+    <path
+        android:fillColor="#F4F4F5"
+        android:pathData="M52,30 L56,30 L56,68 L52,68 Z M54,22 L56,30 L52,30 Z" />
+    <!-- Bloodgroove line -->
+    <path
+        android:fillColor="#EF4444"
+        android:pathData="M53.5,32 L54.5,32 L54.5,65 L53.5,65 Z" />
+    <!-- Crossguard -->
+    <path
+        android:fillColor="#A855F7"
+        android:pathData="M43,68 L65,68 L62,72 L46,72 Z" />
+    <!-- Hilt Grip -->
+    <path
+        android:fillColor="#C084FC"
+        android:pathData="M52,72 L56,72 L56,84 L52,84 Z" />
+    <!-- Pommel Bead -->
+    <path
+        android:fillColor="#F43F5E"
+        android:pathData="M54,84 C56.2,84 58,85.8 58,88 C58,90.2 56.2,92 54,92 C51.8,92 50,90.2 50,88 C50,85.8 51.8,84 54,84 Z" />
+</vector>

@@ -1,0 +1,6 @@
+{
+  "name": "Shadowbound",
+  "description": "Forge your destiny in a choice-driven, dark-fantasy text-RPG. Create an awakened hero, pass attribute trials, unlock spells, and play arcane-themed mini-games.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
